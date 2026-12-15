@@ -1,0 +1,1838 @@
+{
+  "conferences": [
+    {
+      "name": "SEC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 98.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Alabama",
+          "mascot": "Crimson Tide",
+          "primary": "158,27,50",
+          "secondary": "255,255,255",
+          "tertiary": "130,130,130",
+          "prestige": 100.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ALAB",
+          "region": "Southeast"
+        },
+        {
+          "name": "Arkansas",
+          "mascot": "Razorbacks",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 87.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ARKA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Auburn",
+          "mascot": "Tigers",
+          "primary": "12,35,64",
+          "secondary": "232,119,34",
+          "tertiary": "255,255,255",
+          "prestige": 94.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "AUBU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Florida",
+          "mascot": "Gators",
+          "primary": "0,33,165",
+          "secondary": "250,70,22",
+          "tertiary": "255,255,255",
+          "prestige": 95.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "FLOR",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia",
+          "mascot": "Bulldogs",
+          "primary": "186,12,47",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 100.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "GEOR",
+          "region": "Southeast"
+        },
+        {
+          "name": "Kentucky",
+          "mascot": "Wildcats",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KENT",
+          "region": "Southeast"
+        },
+        {
+          "name": "LSU",
+          "mascot": "Tigers",
+          "primary": "70,29,124",
+          "secondary": "253,208,35",
+          "tertiary": "255,255,255",
+          "prestige": 98.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LSU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Mississippi State",
+          "mascot": "Bulldogs",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MISS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Missouri",
+          "mascot": "Tigers",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 89.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MISS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Oklahoma",
+          "mascot": "Sooners",
+          "primary": "132,22,23",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 96.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OKLA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Ole Miss",
+          "mascot": "Rebels",
+          "primary": "20,40,80",
+          "secondary": "206,17,38",
+          "tertiary": "255,255,255",
+          "prestige": 93.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OLEM",
+          "region": "Southeast"
+        },
+        {
+          "name": "South Carolina",
+          "mascot": "Gamecocks",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 89.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SOUT",
+          "region": "Southeast"
+        },
+        {
+          "name": "Tennessee",
+          "mascot": "Volunteers",
+          "primary": "255,130,0",
+          "secondary": "255,255,255",
+          "tertiary": "88,88,88",
+          "prestige": 95.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TENN",
+          "region": "Southeast"
+        },
+        {
+          "name": "Texas",
+          "mascot": "Longhorns",
+          "primary": "191,87,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 99.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TEXA",
+          "region": "Southwest"
+        },
+        {
+          "name": "Texas A&M",
+          "mascot": "Aggies",
+          "primary": "80,0,0",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 94.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TEXA",
+          "region": "Southwest"
+        },
+        {
+          "name": "Vanderbilt",
+          "mascot": "Commodores",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "VAND",
+          "region": "Southeast"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "Big Ten",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 96.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Illinois",
+          "mascot": "Fighting Illini",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ILLI",
+          "region": "Midwest"
+        },
+        {
+          "name": "Indiana",
+          "mascot": "Hoosiers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "INDI",
+          "region": "Midwest"
+        },
+        {
+          "name": "Iowa",
+          "mascot": "Hawkeyes",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 89.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IOWA",
+          "region": "Midwest"
+        },
+        {
+          "name": "Maryland",
+          "mascot": "Terrapins",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 82.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MARY",
+          "region": "Northeast"
+        },
+        {
+          "name": "Michigan",
+          "mascot": "Wolverines",
+          "primary": "0,39,76",
+          "secondary": "255,203,5",
+          "tertiary": "255,255,255",
+          "prestige": 99.0,
+          "offenseScheme": "power",
+          "defenseScheme": "3-4",
+          "abbreviation": "MICH",
+          "region": "Midwest"
+        },
+        {
+          "name": "Michigan State",
+          "mascot": "Spartans",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 87.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MICH",
+          "region": "Midwest"
+        },
+        {
+          "name": "Minnesota",
+          "mascot": "Golden Gophers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 86.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MINN",
+          "region": "Midwest"
+        },
+        {
+          "name": "Nebraska",
+          "mascot": "Cornhuskers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 92.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NEBR",
+          "region": "Midwest"
+        },
+        {
+          "name": "Northwestern",
+          "mascot": "Wildcats",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NORT",
+          "region": "Midwest"
+        },
+        {
+          "name": "Ohio State",
+          "mascot": "Buckeyes",
+          "primary": "187,0,0",
+          "secondary": "102,102,102",
+          "tertiary": "255,255,255",
+          "prestige": 100.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OHIO",
+          "region": "Midwest"
+        },
+        {
+          "name": "Oregon",
+          "mascot": "Ducks",
+          "primary": "0,120,65",
+          "secondary": "254,210,0",
+          "tertiary": "0,0,0",
+          "prestige": 98.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-4",
+          "abbreviation": "OREG",
+          "region": "West"
+        },
+        {
+          "name": "Penn State",
+          "mascot": "Nittany Lions",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "180,180,180",
+          "prestige": 96.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "PENN",
+          "region": "Northeast"
+        },
+        {
+          "name": "Purdue",
+          "mascot": "Boilermakers",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "PURD",
+          "region": "Midwest"
+        },
+        {
+          "name": "Rutgers",
+          "mascot": "Scarlet Knights",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "RUTG",
+          "region": "Northeast"
+        },
+        {
+          "name": "UCLA",
+          "mascot": "Bruins",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 89.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UCLA",
+          "region": "West"
+        },
+        {
+          "name": "USC",
+          "mascot": "Trojans",
+          "primary": "153,0,0",
+          "secondary": "255,204,0",
+          "tertiary": "255,255,255",
+          "prestige": 95.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "USC",
+          "region": "West"
+        },
+        {
+          "name": "Washington",
+          "mascot": "Huskies",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 91.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WASH",
+          "region": "West"
+        },
+        {
+          "name": "Wisconsin",
+          "mascot": "Badgers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 90.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WISC",
+          "region": "Midwest"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "ACC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 89.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Boston College",
+          "mascot": "Eagles",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BC",
+          "region": "Northeast"
+        },
+        {
+          "name": "California",
+          "mascot": "Golden Bears",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CALI",
+          "region": "West"
+        },
+        {
+          "name": "Clemson",
+          "mascot": "Tigers",
+          "primary": "242,102,33",
+          "secondary": "82,45,128",
+          "tertiary": "255,255,255",
+          "prestige": 96.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CLEM",
+          "region": "Southeast"
+        },
+        {
+          "name": "Duke",
+          "mascot": "Blue Devils",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "DUKE",
+          "region": "Southeast"
+        },
+        {
+          "name": "Florida State",
+          "mascot": "Seminoles",
+          "primary": "120,47,64",
+          "secondary": "206,184,136",
+          "tertiary": "255,255,255",
+          "prestige": 94.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "3-3-5",
+          "abbreviation": "FLOR",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia Tech",
+          "mascot": "Yellow Jackets",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 84.0,
+          "offenseScheme": "power",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GT",
+          "region": "Southeast"
+        },
+        {
+          "name": "Louisville",
+          "mascot": "Cardinals",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 90.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LOUI",
+          "region": "Southeast"
+        },
+        {
+          "name": "Miami (FL)",
+          "mascot": "Hurricanes",
+          "primary": "247,103,28",
+          "secondary": "0,102,68",
+          "tertiary": "255,255,255",
+          "prestige": 93.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MIA",
+          "region": "Southeast"
+        },
+        {
+          "name": "NC State",
+          "mascot": "Wolfpack",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 85.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NCSU",
+          "region": "Southeast"
+        },
+        {
+          "name": "North Carolina",
+          "mascot": "Tar Heels",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 87.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UNC",
+          "region": "Southeast"
+        },
+        {
+          "name": "Pittsburgh",
+          "mascot": "Panthers",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 86.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "PITT",
+          "region": "Northeast"
+        },
+        {
+          "name": "SMU",
+          "mascot": "Mustangs",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 89.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SMU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Stanford",
+          "mascot": "Cardinal",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "STAN",
+          "region": "West"
+        },
+        {
+          "name": "Syracuse",
+          "mascot": "Orange",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SYRA",
+          "region": "Northeast"
+        },
+        {
+          "name": "Virginia",
+          "mascot": "Cavaliers",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 82.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "VIRG",
+          "region": "Southeast"
+        },
+        {
+          "name": "Virginia Tech",
+          "mascot": "Hokies",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 87.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "VIRG",
+          "region": "Southeast"
+        },
+        {
+          "name": "Wake Forest",
+          "mascot": "Demon Deacons",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 78.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WAKE",
+          "region": "Southeast"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "Big 12",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 87.0,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Arizona",
+          "mascot": "Wildcats",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 87.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ARIZ",
+          "region": "West"
+        },
+        {
+          "name": "Arizona State",
+          "mascot": "Sun Devils",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 88.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ASU",
+          "region": "West"
+        },
+        {
+          "name": "Baylor",
+          "mascot": "Bears",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 86.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BAYL",
+          "region": "Southwest"
+        },
+        {
+          "name": "BYU",
+          "mascot": "Cougars",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 91.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BYU",
+          "region": "South"
+        },
+        {
+          "name": "Cincinnati",
+          "mascot": "Bearcats",
+          "primary": "230,30,45",
+          "secondary": "0,0,0",
+          "tertiary": "255,255,255",
+          "prestige": 85.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CINC",
+          "region": "Midwest"
+        },
+        {
+          "name": "Colorado",
+          "mascot": "Buffaloes",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 87.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "COLO",
+          "region": "West"
+        },
+        {
+          "name": "Houston",
+          "mascot": "Cougars",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "HOUS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Iowa State",
+          "mascot": "Cyclones",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "IOWA",
+          "region": "Midwest"
+        },
+        {
+          "name": "Kansas",
+          "mascot": "Jayhawks",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KANS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Kansas State",
+          "mascot": "Wildcats",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 89.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KANS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Oklahoma State",
+          "mascot": "Cowboys",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 90.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OKST",
+          "region": "Midwest"
+        },
+        {
+          "name": "TCU",
+          "mascot": "Horned Frogs",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 90.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TCU",
+          "region": "Southwest"
+        },
+        {
+          "name": "Texas Tech",
+          "mascot": "Red Raiders",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 89.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TTU",
+          "region": "Southwest"
+        },
+        {
+          "name": "UCF",
+          "mascot": "Knights",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 82.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UCF",
+          "region": "South"
+        },
+        {
+          "name": "Utah",
+          "mascot": "Utes",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 94.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UTAH",
+          "region": "West"
+        },
+        {
+          "name": "West Virginia",
+          "mascot": "Mountaineers",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WVU",
+          "region": "South"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "Pac-12",
+      "requiredConferenceGames": 7,
+      "conferencePrestige": 80.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Boise State",
+          "mascot": "Broncos",
+          "primary": "0,51,160",
+          "secondary": "214,79,56",
+          "tertiary": "255,255,255",
+          "prestige": 90.0,
+          "offenseScheme": "pro",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BOIS",
+          "region": "West"
+        },
+        {
+          "name": "Colorado State",
+          "mascot": "Rams",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CSU",
+          "region": "West"
+        },
+        {
+          "name": "Fresno State",
+          "mascot": "Bulldogs",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "FRES",
+          "region": "West"
+        },
+        {
+          "name": "Oregon State",
+          "mascot": "Beavers",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OREG",
+          "region": "West"
+        },
+        {
+          "name": "San Diego State",
+          "mascot": "Aztecs",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SDSU",
+          "region": "West"
+        },
+        {
+          "name": "Texas State",
+          "mascot": "Bobcats",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TEXA",
+          "region": "Southwest"
+        },
+        {
+          "name": "Utah State",
+          "mascot": "Aggies",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 78.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UTAH",
+          "region": "West"
+        },
+        {
+          "name": "Washington State",
+          "mascot": "Cougars",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 86.0,
+          "offenseScheme": "airRaid",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WASH",
+          "region": "West"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "American",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 77.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Army",
+          "mascot": "Black Knights",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 81.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "ARMY",
+          "region": "Northeast"
+        },
+        {
+          "name": "Charlotte",
+          "mascot": "49ers",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 70.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CHAR",
+          "region": "Southeast"
+        },
+        {
+          "name": "East Carolina",
+          "mascot": "Pirates",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ECU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Florida Atlantic",
+          "mascot": "Owls",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 74.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "FAU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Memphis",
+          "mascot": "Tigers",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 85.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MEMP",
+          "region": "Southeast"
+        },
+        {
+          "name": "Navy",
+          "mascot": "Midshipmen",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 82.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "NAVY",
+          "region": "Northeast"
+        },
+        {
+          "name": "North Texas",
+          "mascot": "Mean Green",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NORT",
+          "region": "Southwest"
+        },
+        {
+          "name": "Rice",
+          "mascot": "Owls",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 75.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "RICE",
+          "region": "Southeast"
+        },
+        {
+          "name": "Temple",
+          "mascot": "Owls",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 73.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TEMP",
+          "region": "Northeast"
+        },
+        {
+          "name": "Tulane",
+          "mascot": "Green Wave",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 84.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TULA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Tulsa",
+          "mascot": "Golden Hurricane",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TULS",
+          "region": "Southeast"
+        },
+        {
+          "name": "UAB",
+          "mascot": "Blazers",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 76.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UAB",
+          "region": "Southeast"
+        },
+        {
+          "name": "South Florida",
+          "mascot": "Bulls",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 82.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "USF",
+          "region": "Southeast"
+        },
+        {
+          "name": "UTSA",
+          "mascot": "Roadrunners",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UTSA",
+          "region": "Southwest"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "Mountain West",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 73.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Air Force",
+          "mascot": "Falcons",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 84.0,
+          "offenseScheme": "option",
+          "defenseScheme": "3-4",
+          "abbreviation": "AFA",
+          "region": "Plains"
+        },
+        {
+          "name": "Hawaii",
+          "mascot": "Rainbow Warriors",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 73.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "HAW",
+          "region": "West"
+        },
+        {
+          "name": "Nevada",
+          "mascot": "Wolf Pack",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NEVA",
+          "region": "West"
+        },
+        {
+          "name": "New Mexico",
+          "mascot": "Lobos",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 74.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UNM",
+          "region": "West"
+        },
+        {
+          "name": "North Dakota State",
+          "mascot": "Bison",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NDSU",
+          "region": "Midwest"
+        },
+        {
+          "name": "Northern Illinois",
+          "mascot": "Huskies",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 70.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NIU",
+          "region": "Midwest"
+        },
+        {
+          "name": "San Jose State",
+          "mascot": "Spartans",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 76.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SJSU",
+          "region": "West"
+        },
+        {
+          "name": "UNLV",
+          "mascot": "Rebels",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 81.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UNLV",
+          "region": "West"
+        },
+        {
+          "name": "UTEP",
+          "mascot": "Miners",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 71.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UTEP",
+          "region": "Southwest"
+        },
+        {
+          "name": "Wyoming",
+          "mascot": "Cowboys",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WYOM",
+          "region": "West"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "Sun Belt",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 71.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Appalachian State",
+          "mascot": "Mountaineers",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 82.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "APP",
+          "region": "Southeast"
+        },
+        {
+          "name": "Arkansas State",
+          "mascot": "Red Wolves",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 73.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ARKA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Coastal Carolina",
+          "mascot": "Chanticleers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 78.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CCU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia Southern",
+          "mascot": "Eagles",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GASO",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia State",
+          "mascot": "Panthers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 69.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "GSU",
+          "region": "Southeast"
+        },
+        {
+          "name": "James Madison",
+          "mascot": "Dukes",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 83.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "JAME",
+          "region": "Southeast"
+        },
+        {
+          "name": "Louisiana",
+          "mascot": "Ragin' Cajuns",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ULL",
+          "region": "Southeast"
+        },
+        {
+          "name": "Louisiana Tech",
+          "mascot": "Bulldogs",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 75.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LOUI",
+          "region": "Southeast"
+        },
+        {
+          "name": "Marshall",
+          "mascot": "Thundering Herd",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MARS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Old Dominion",
+          "mascot": "Monarchs",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 74.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ODU",
+          "region": "Southeast"
+        },
+        {
+          "name": "South Alabama",
+          "mascot": "Jaguars",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 75.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "USA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Southern Miss",
+          "mascot": "Golden Eagles",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 76.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "USM",
+          "region": "Southeast"
+        },
+        {
+          "name": "Troy",
+          "mascot": "Trojans",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 80.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TROY",
+          "region": "Southeast"
+        },
+        {
+          "name": "UL Monroe",
+          "mascot": "Warhawks",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 70.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "ULM",
+          "region": "Southeast"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "MAC",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 67.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Akron",
+          "mascot": "Zips",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 66.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "AKRO",
+          "region": "South"
+        },
+        {
+          "name": "Ball State",
+          "mascot": "Cardinals",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BALL",
+          "region": "Midwest"
+        },
+        {
+          "name": "Bowling Green",
+          "mascot": "Falcons",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 72.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BGSU",
+          "region": "Midwest"
+        },
+        {
+          "name": "Buffalo",
+          "mascot": "Bulls",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 71.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "BUFF",
+          "region": "Northeast"
+        },
+        {
+          "name": "Central Michigan",
+          "mascot": "Chippewas",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 70.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "CMU",
+          "region": "Midwest"
+        },
+        {
+          "name": "Eastern Michigan",
+          "mascot": "Eagles",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 69.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "EMU",
+          "region": "Midwest"
+        },
+        {
+          "name": "Kent State",
+          "mascot": "Golden Flashes",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KENT",
+          "region": "Midwest"
+        },
+        {
+          "name": "Miami (OH)",
+          "mascot": "RedHawks",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "M-OH",
+          "region": "Midwest"
+        },
+        {
+          "name": "Ohio",
+          "mascot": "Bobcats",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 74.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "OHIO",
+          "region": "Midwest"
+        },
+        {
+          "name": "Sacramento State",
+          "mascot": "Hornets",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 63.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SAC",
+          "region": "South"
+        },
+        {
+          "name": "Toledo",
+          "mascot": "Rockets",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 79.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "TOLE",
+          "region": "Midwest"
+        },
+        {
+          "name": "UMass",
+          "mascot": "Minutemen",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "UMAS",
+          "region": "Northeast"
+        },
+        {
+          "name": "Western Michigan",
+          "mascot": "Broncos",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 75.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WMU",
+          "region": "Midwest"
+        }
+      ],
+      "protectedPairs": []
+    },
+    {
+      "name": "Conference USA",
+      "requiredConferenceGames": 8,
+      "conferencePrestige": 64.0,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Delaware",
+          "mascot": "Blue Hens",
+          "primary": "0,48,95",
+          "secondary": "255,255,255",
+          "tertiary": "190,190,190",
+          "prestige": 64.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "DELA",
+          "region": "Northeast"
+        },
+        {
+          "name": "FIU",
+          "mascot": "Panthers",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 68.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "FIU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Jacksonville State",
+          "mascot": "Gamecocks",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 73.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "JAX",
+          "region": "Southeast"
+        },
+        {
+          "name": "Kennesaw State",
+          "mascot": "Owls",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 69.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "KEN",
+          "region": "Southeast"
+        },
+        {
+          "name": "Liberty",
+          "mascot": "Flames",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 77.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "LIBE",
+          "region": "Southeast"
+        },
+        {
+          "name": "Middle Tennessee",
+          "mascot": "Blue Raiders",
+          "primary": "180,25,45",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 70.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MTSU",
+          "region": "Southeast"
+        },
+        {
+          "name": "Missouri State",
+          "mascot": "Bears",
+          "primary": "230,100,20",
+          "secondary": "0,45,90",
+          "tertiary": "255,255,255",
+          "prestige": 65.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "MOST",
+          "region": "Midwest"
+        },
+        {
+          "name": "New Mexico State",
+          "mascot": "Aggies",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 67.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "NMSU",
+          "region": "Southwest"
+        },
+        {
+          "name": "Sam Houston",
+          "mascot": "Bearkats",
+          "primary": "80,40,120",
+          "secondary": "255,255,255",
+          "tertiary": "0,0,0",
+          "prestige": 72.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "SAMH",
+          "region": "Southwest"
+        },
+        {
+          "name": "Western Kentucky",
+          "mascot": "Hilltoppers",
+          "primary": "0,100,70",
+          "secondary": "255,205,0",
+          "tertiary": "255,255,255",
+          "prestige": 75.0,
+          "offenseScheme": "spread",
+          "defenseScheme": "4-2-5",
+          "abbreviation": "WKU",
+          "region": "Southeast"
+        }
+      ],
+      "protectedPairs": []
+    }
+  ],
+  "independents": [
+    {
+      "name": "Notre Dame",
+      "mascot": "Fighting Irish",
+      "primary": "12,35,64",
+      "secondary": "193,163,88",
+      "tertiary": "255,255,255",
+      "prestige": 96.0,
+      "offenseScheme": "pro",
+      "defenseScheme": "4-2-5",
+      "abbreviation": "ND",
+      "region": "Midwest",
+      "tier": "Independent"
+    },
+    {
+      "name": "UConn",
+      "mascot": "Huskies",
+      "primary": "0,35,75",
+      "secondary": "255,255,255",
+      "tertiary": "200,200,200",
+      "prestige": 72.0,
+      "offenseScheme": "spread",
+      "defenseScheme": "3-4",
+      "abbreviation": "CONN",
+      "region": "Northeast",
+      "tier": "Independent"
+    }
+  ],
+  "bowls": [
+    {
+      "name": "Pop-Tarts Bowl"
+    },
+    {
+      "name": "Gator Bowl"
+    },
+    {
+      "name": "Citrus Bowl"
+    },
+    {
+      "name": "Liberty Bowl"
+    },
+    {
+      "name": "Alamo Bowl"
+    },
+    {
+      "name": "Holiday Bowl"
+    },
+    {
+      "name": "Sun Bowl"
+    },
+    {
+      "name": "Texas Bowl"
+    },
+    {
+      "name": "Music City Bowl"
+    },
+    {
+      "name": "ReliaQuest Bowl"
+    },
+    {
+      "name": "Duke's Mayo Bowl"
+    },
+    {
+      "name": "Fenway Bowl"
+    },
+    {
+      "name": "Birmingham Bowl"
+    },
+    {
+      "name": "Gasparilla Bowl"
+    },
+    {
+      "name": "Frisco Bowl"
+    },
+    {
+      "name": "Armed Forces Bowl"
+    },
+    {
+      "name": "Famous Idaho Potato Bowl"
+    },
+    {
+      "name": "New Mexico Bowl"
+    },
+    {
+      "name": "Hawaii Bowl"
+    },
+    {
+      "name": "Boca Raton Bowl"
+    }
+  ],
+  "ny6Bowls": [
+    {
+      "name": "Rose Bowl"
+    },
+    {
+      "name": "Sugar Bowl"
+    },
+    {
+      "name": "Orange Bowl"
+    },
+    {
+      "name": "Cotton Bowl"
+    },
+    {
+      "name": "Peach Bowl"
+    },
+    {
+      "name": "Fiesta Bowl"
+    }
+  ],
+  "rivalries": [],
+  "protectedPairs": []
+}
